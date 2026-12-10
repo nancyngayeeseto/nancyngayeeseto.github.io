@@ -450,10 +450,10 @@ body.live .live-banner{display:flex}
 .fdot.lost{background:transparent;border:2.5px solid var(--c)}
 .deal-comp{display:inline-flex;align-items:center;gap:5px;font-weight:600;color:var(--ink-2)}
 .deal-comp::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
-.pick-card{display:none}
+.grid > .card.pad.pick-card{display:none}
 .pick-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .pchip .c-dot{width:10px;height:10px;border-radius:50%;background:var(--c);margin-left:8px}
-body.mode-all .pick-card{display:block}
+body.mode-all .grid > .card.pad.pick-card{display:flex}
 body.mode-all #view-talk > :not(.pick-card),body.mode-all #view-plays > :not(.pick-card){display:none}
 body.live.mode-all #view-plays[hidden]{display:none!important}
 @media (max-width:720px){
